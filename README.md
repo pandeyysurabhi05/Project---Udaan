@@ -18,3 +18,6 @@ This repository documents my learning journey.
 Started: July 2026
 
 Let's build something amazing. 🚀
+## 📚 Progress Log
+
+- ✅ Day 7: Created my first GitHub repository and made my first commit.
